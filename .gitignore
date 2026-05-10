@@ -2,3 +2,13 @@
 .env
 .DS_Store
 venv_clean/
+
+# Claude
+.claude/
+CLAUDE.md
+
+# Python cache
+__pycache__/
+
+# Graphify
+graphify-out/
